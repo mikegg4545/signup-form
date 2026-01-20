@@ -14,15 +14,25 @@
     <label for="password">Password</label>
     <input type="password" class="form-control" id="password" placeholder="Password">
   </div>
-    <div class="form-group">
+  <div class="form-group">
     <label for="githubUsername">Github Username</label>
     <input type="username" class="form-control" id="githubUsername" placeholder="Username">
   </div>
-  <div class="form-group">
-    <label for="exampleInputFile">File input</label>
-    <input type="file" id="exampleInputFile">
-    <p class="help-block">Example block-level help text here.</p>
+
+  <fieldset>
+  <legend>Choose account Type:</legend>
+  <div>
+  <input type="radio" id="account-enterprise" name="account" value="Enterprise">
+  <label for="account-enterprise">Enterprise</label><br>
+
+  <input type="radio" id="account-pro" name="account" value="Pro">
+  <label for="account-pro">Pro</label><br>
+
+  <input type="radio" id="account-free" name="account" value="Free">
+  <label for="account-free">Free</label><br>
   </div>
+</fieldset>
+
   <div class="checkbox">
     <label>
       <input type="checkbox"> Remember me
